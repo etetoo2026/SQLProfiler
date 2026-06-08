@@ -7,7 +7,9 @@ Wraps SQLAlchemy's engine event system to intercept every query, measure executi
 
 ## Quick Start
 ```bash
-pip install sqlprofiler
+git clone https://github.com/MrHassan2027/SQLProfiler
+cd SQLProfiler
+pip install -e .
 ```
 
 ```python
